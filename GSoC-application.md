@@ -30,7 +30,7 @@
 6. What do you think we should have asked you that we haven't already? Propose a question here (and answer it).
 7. One aim of our organization is to increase diversity in open source science software development. How do you suggest we help members of underrepresented groups become involved in our project?
 
-# Project proposal and timeline
+# Project proposal
 
 **Propose a project you would like to work on.** This portion of the application is the most in-depth, and is the key metric by which we accept or reject students. We recommend that you discuss your project with the relevant mentors in our Google Group before submitting a proposal. Citations are expected, and you should expect to write several pages and include diagrams.
 
