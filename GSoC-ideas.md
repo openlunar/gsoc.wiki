@@ -25,7 +25,7 @@ The second is a lunar renderer:
 * Stub out landing renderings for future development?
 * C/C++ with Python API
 
-Mentor: [John Woods](http://github.com/autumnsault)
+Mentors: [Aaron Goldstein](https://github.com/a3ng7n), [John Woods](http://github.com/autumnsault)
 
 # SpiceyPy: Expose buried functions
 
@@ -53,7 +53,7 @@ Mentor: [John Woods](http://github.com/autumnsault)
 
 URL: https://github.com/openlunar/trajectory
 
-* There exists a large solution space of lunar trajectories. The library already includes patched conic, and circular restricted three-body problem is in work; we would like to include other strategies as well.
+* There exists a large solution space of lunar trajectories. The library already includes patched conic, and circular restricted three-body problem is in work; we would like to include other strategies as well
 
 # Open Architecture
 Mentors: Morgan Martinez, [Jessy Kate Schingler](https://github.com/jessykate)
