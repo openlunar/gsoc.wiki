@@ -8,5 +8,5 @@ First, you should join our mailing list if you wish to participate in Google Sum
 
 Secondly, check out the issues trackers on our projects:
 
-1. http://github.com/openlunar (most org projects)
-2. http://github.com/AndrewAnnex/SpiceyPy
+* http://github.com/openlunar (most org projects)
+* http://github.com/AndrewAnnex/SpiceyPy
