@@ -1,5 +1,5 @@
 # Open Star Tracker
-Mentors: [Andrew Tennenbaum](https://github.com/aztennenbaum), [John Woods](http://github.com/autumnsault), [Sam Gawthrop](https://github.com/samgawthrop)
+Mentor: [Andrew Tennenbaum](https://github.com/aztennenbaum)
 
 * Implement contours method for GPU, or use some other edge detection method available in GPU, for identifying stars in an image
 * Implement QUEST filter to smooth attitude output from star tracker
