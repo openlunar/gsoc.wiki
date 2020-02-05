@@ -37,7 +37,7 @@ You should generally be familiar with the other requirements Google places on st
 3. Do you have any other employment this summer?
 4. Are you planning any vacations this summer?
 5. What are your hobbies? Tell us a little about yourself that isn't reflected in your application.
-6. What do you think we should have asked you that we haven't already? Propose a question here (and answer it).
+6. Do you have anything else to add that you think we should have asked?
 7. One aim of our organization is to increase diversity in open source science software development. How do you suggest we help members of underrepresented groups become involved in our project?
 
 # Project proposal
