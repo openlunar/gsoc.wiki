@@ -1,4 +1,4 @@
-Welcome to the Open Lunar Google Summer of Code wiki
+Welcome to the Open Lunar Google Summer of Code wiki.
 
 Please look at the navigation bar on the right for the student application and list of ideas you might pursue for yours.
 
