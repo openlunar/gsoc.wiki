@@ -1,3 +1,5 @@
+These ideas are works in progress. Feel free to add or revise!
+
 # Open Star Tracker
 Star trackers take pictures of the stars, and from unique star patterns, attempt to determine the attitude of a spacecraft. 
 
@@ -5,10 +7,10 @@ Mentor: [Andrew Tennenbaum](https://github.com/aztennenbaum), [Sam Gawthrop](htt
 
 URL: http://github.com/openlunar/openstartracker
 
-* Implement contours method for GPU, or use some other edge detection method available in GPU, for identifying stars in an image
-* Implement QUEST filter to smooth attitude output from star tracker
+* Implement [contours](https://docs.opencv.org/3.4/d4/d73/tutorial_py_contours_begin.html) method for GPU, or use some other edge detection method available in GPU, for identifying stars in an image
 * Improve C/C++ code, rewrite of Python code for memory efficiency
 * Develop test to select field-of-view to achieve a desired measurement update frequency
+* Produce algorithm to identify optimal de-focus for a given camera/optics (for subpixel accuracy)
 
 # Starfield and Lunar Simulators
 There are a handful of simulators we need in order to test spacecraft optics.
