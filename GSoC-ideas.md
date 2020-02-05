@@ -1,4 +1,6 @@
 # Open Star Tracker
+Star trackers take pictures of the stars, and from unique star patterns, attempt to determine the attitude of a spacecraft. 
+
 Mentor: [Andrew Tennenbaum](https://github.com/aztennenbaum), [Sam Gawthrop](https://github.com/samgawthrop)
 
 URL: http://github.com/openlunar/openstartracker
@@ -8,14 +10,12 @@ URL: http://github.com/openlunar/openstartracker
 * Improve C/C++ code, rewrite of Python code for memory efficiency
 * Develop test to select field-of-view to achieve a desired measurement update frequency
 
-# Starfield Simulator
-Mentor: [John Woods](http://github.com/autumnsault)
+# Starfield and Lunar Simulators
+There are a handful of simulators we need in order to test spacecraft optics.
 
-* Build smartphone based starfield simulator for testing star tracker
+The first of these is a starfield simulator. We want to develop a simple application that can run on a smart phone, placed in front of the star tracker camera, and be used to test a star tracker.
 
-# Lunar Renderer
-Mentor: [John Woods](http://github.com/autumnsault)
-
+The second is a lunar renderer:
 * Build renderer using LRO digital terrain models that draws the moon, with ability to control sun position.
 * Renderer should produce high-fidelity images that can be matched to real lunar images using OpenCV descriptors.
 * Far-away render during earth–moon transit
@@ -23,14 +23,7 @@ Mentor: [John Woods](http://github.com/autumnsault)
 * Stub out landing renderings for future development?
 * C/C++ with Python API
 
-# Flight Software GN&C Library
-Mentor: [John Woods](http://github.com/autumnsault), [Sam Gawthrop](https://github.com/samgawthrop)
-* Porting some SPICE-like functionalities to simple extractable functions that are optimized for flight software (no dynamic memory, fast, efficient):
-** Frame transforms
-** Solar ephemeris
-** Lunar ephemeris
-** Camera frustum intersection with ellipsoid
-** Earth magnetic field models
+Mentor: [John Woods](http://github.com/autumnsault)
 
 # SpiceyPy: Expose buried functions
 
@@ -40,6 +33,18 @@ URL: https://github.com/AndrewAnnex/SpiceyPy
 
 * SPICE has a lot of functions which aren't documented in the C interface but are nonetheless useful. Examples include the file write utilities and also various geometric functions. We want these exposed to Python in SpiceyPy.
 * Handling of SPICE errors is terrible right now. It gives a truncated error message in a lot of cases and it's almost impossible to track down the actual cause of the error without going into the C code. Error handling needs to be refactored.
+
+# Flight Software GN&C Library
+Think of this library as containing the base API for the spacecraft. They tell the spacecraft important information, such as where the sun is located, how much of the moon is visible, the rotation of the earth, and so on.
+
+Mentor: [John Woods](http://github.com/autumnsault), [Sam Gawthrop](https://github.com/samgawthrop)
+
+* Porting some SPICE-like functionalities to simple extractable functions that are optimized for flight software (no dynamic memory, fast, efficient):
+** Frame transforms
+** Solar ephemeris
+** Lunar ephemeris
+** Camera frustum intersection with ellipsoid
+** Earth magnetic field models
 
 # Lunar Trajectory
 Mentor: [John Woods](http://github.com/autumnsault)
