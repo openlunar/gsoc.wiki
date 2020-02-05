@@ -34,7 +34,7 @@ Mentor: [Andrew Annex](http://github.com/AndrewAnnex)
 URL: https://github.com/AndrewAnnex/SpiceyPy
 
 * SPICE has a lot of functions which aren't documented in the C interface but are nonetheless useful. Examples include the file write utilities and also various geometric functions. We want these exposed to Python in SpiceyPy.
-* Handling of SPICE errors is terrible right now. It gives a truncated error message in a lot of cases and it's almost impossible to track down the actual cause of the error without going into the C code. Error handling needs to be refactored.
+* Handling of SPICE errors needs improvement. It gives a truncated error message in a lot of cases and it's difficult to track down the actual cause of the error without going into the C code. Error handling needs to be refactored.
 
 # Flight Software GN&C Library
 Think of this library as containing the base API for the spacecraft. They tell the spacecraft important information, such as where the sun is located, how much of the moon is visible, the rotation of the earth, and so on.
