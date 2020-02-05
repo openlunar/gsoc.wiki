@@ -22,23 +22,22 @@
 
 # Expectations
 
-## Our expectations
-
 Please make sure you've read GSoC's [code of conduct](https://opensource.google/conduct/) and [roles and responsibilities](https://developers.google.com/open-source/gsoc/help/responsibilities).
 
 Note that we expect students to put in a [a minimum of thirty hours every week](https://google.github.io/gsocguides/student/time-management-for-students).
 
 You should generally be familiar with the other requirements Google places on students for Google Summer of Code.
 
-## About you
-
 1. What other commitments do you have this summer aside from GSoC? What obstacles do you foresee this summer as far as contributing the full thirty hours per week during GSoC?
 2. How many classes are you taking this summer?
 3. Do you have any other employment this summer?
 4. Are you planning any vacations this summer?
-5. What are your hobbies? Tell us a little about yourself that isn't reflected in your application.
-6. Do you have anything else to add that you think we should have asked?
-7. One aim of our organization is to increase diversity in open source science software development. How do you suggest we help members of underrepresented groups become involved in our project?
+
+# Miscellaneous / about you
+
+1. What are your hobbies? Tell us a little about yourself that isn't reflected in your application.
+2. Do you have anything else to add that you think we should have asked?
+3. One aim of our organization is to increase diversity in open source science software development. How do you suggest we help members of underrepresented groups become involved in our project?
 
 # Project proposal
 
