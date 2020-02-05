@@ -1,5 +1,5 @@
 # Open Star Tracker
-Mentors: Andrew Tennenbaum, [John Woods](http://github.com/autumnsault), Sam Gawthrop
+Mentors: [Andrew Tennenbaum](https://github.com/aztennenbaum), [John Woods](http://github.com/autumnsault), [Sam Gawthrop](https://github.com/samgawthrop)
 
 * Implement contours method for GPU, or use some other edge detection method available in GPU, for identifying stars in an image
 * Implement QUEST filter to smooth attitude output from star tracker
@@ -22,7 +22,7 @@ Mentor: [John Woods](http://github.com/autumnsault)
 * C/C++ with Python API
 
 # Flight Software GN&C Library
-Mentor: John Woods, Sam Gawthrop
+Mentor: [John Woods](http://github.com/autumnsault), [Sam Gawthrop](https://github.com/samgawthrop)
 * Porting some SPICE-like functionalities to simple extractable functions that are optimized for flight software (no dynamic memory, fast, efficient):
 ** Frame transforms
 ** Solar ephemeris
@@ -47,7 +47,7 @@ URL: https://github.com/openlunar/trajectory
 * There exists a large solution space of lunar trajectories. The library already includes patched conic, and circular restricted three-body problem is in work; we would like to include other strategies as well.
 
 # Open Architecture
-Mentors: Morgan Martinez, Jessy Kate Schingler
+Mentors: Morgan Martinez, [Jessy Kate Schingler](https://github.com/jessykate)
 
 * Open source roadmapping and visualization tool that can switch between timeline and network displays, with drill down capability.  
 * An open source tool for delegated experts to review and categorize content submissions. 
