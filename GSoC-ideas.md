@@ -40,11 +40,11 @@ Think of this library as containing the base API for the spacecraft. They tell t
 Mentor: [John Woods](http://github.com/autumnsault), [Sam Gawthrop](https://github.com/samgawthrop)
 
 * Porting some SPICE-like functionalities to simple extractable functions that are optimized for flight software (no dynamic memory, fast, efficient):
-** Frame transforms
-** Solar ephemeris
-** Lunar ephemeris
-** Camera frustum intersection with ellipsoid
-** Earth magnetic field models
+ * Frame transforms
+ * Solar ephemeris
+ * Lunar ephemeris
+ * Camera frustum intersection with ellipsoid
+ * Earth magnetic field models
 
 # Lunar Trajectory
 Mentor: [John Woods](http://github.com/autumnsault)
