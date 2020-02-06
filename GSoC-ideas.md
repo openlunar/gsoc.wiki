@@ -55,7 +55,7 @@ URL: https://github.com/openlunar/trajectory
 
 * There exists [a large solution space of lunar trajectories](https://drive.google.com/file/d/1APieHsQVJLaYaIKjXDYBSRdcJIEiw9qa/view?usp=sharing)
 * Library already includes patched conic, and [circular restricted three-body problem is in work](https://github.com/openlunar/trajectory/issues/1)
-* We would like to include other strategies as well
+* We would like to include other strategies as well, so that we can obtain any of the trajectories described in the Topputo paper (linked in the first bullet)
 
 # Open Architecture
 Mentors: Morgan Martinez, [Jessy Kate Schingler](https://github.com/jessykate)
