@@ -53,7 +53,9 @@ Mentor: [John Woods](http://github.com/autumnsault)
 
 URL: https://github.com/openlunar/trajectory
 
-* There exists [a large solution space of lunar trajectories](https://drive.google.com/file/d/1APieHsQVJLaYaIKjXDYBSRdcJIEiw9qa/view?usp=sharing). The library already includes patched conic, and circular restricted three-body problem is in work; we would like to include other strategies as well
+* There exists [a large solution space of lunar trajectories](https://drive.google.com/file/d/1APieHsQVJLaYaIKjXDYBSRdcJIEiw9qa/view?usp=sharing)
+* Library already includes patched conic, and [circular restricted three-body problem is in work](https://github.com/openlunar/trajectory/issues/1)
+* We would like to include other strategies as well
 
 # Open Architecture
 Mentors: Morgan Martinez, [Jessy Kate Schingler](https://github.com/jessykate)
